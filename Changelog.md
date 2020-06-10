@@ -1,0 +1,39 @@
+We'll try out best to keep this list up to date with our releases and what we have changed over time. All times associated with a releases are ISO date strings, because dates and timezones are hard
+
+### Mod and server release 2020-06-08T06:32:18.296Z
+- Include setting to update silver awards for viewers
+- Restructure of setting menu
+
+### Mod release 2020-04-29T07:07:33.971Z
+- Added all weather events to be available in polls
+- Refactored existing game conditions to be dynamically created
+- Added all game conditions available for polls as a result of above refactor
+- Had a great chat with LSether on stream while I worked on it, thanks mate!
+
+### Server release 2020-04-08T00:27:35.099Z
+- Fixed a small bug where the UI showed the wrong poll winner
+
+### Mod and Server release 2020-04-01T06:15:57.187Z
+- Made user purchases show up in game with their name attributed to the purchase
+- Created an endpoint for finding currently active channels (stepping stone work, more to come later)
+
+### Mod and Server release 2020-03-25T06:45:09.049Z
+- Fix animal metamorphosis to preserve animal names
+- Make a fix in the mod so it doesn't stutter when Twitch events occur
+
+### UI Release 2020-03-24T23:53:33.711Z
+- Fixed a nasty bug that caused the UI to hammer our server with requests
+- Updated the UI to look prettier
+- Made some enhancement to the the way the UI works
+    - Search bar always visible in the store
+    - Errors always show at top of the store if they happen
+
+### Mod Release 2020-03-21T22:46:00.000Z
+- Actually fixed the debug window issue
+- Added Animal Metamorphosis event
+- Added Luciferium Addiction event
+- Added Clear Addiction event
+- Added Clear Filth event
+- Added Good night's sleep event
+- Added Wrong side of the bed event
+- Fixed animal self tame event
