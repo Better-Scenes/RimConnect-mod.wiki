@@ -1,12 +1,12 @@
 # RimConnect
 
 Welcome to the RimConnect wiki! This will be a repository of information on 
-[how to use it](https://github.com/InfinitySamurai/RimConnect/wiki/Setting-up), 
-[troubleshooting](https://github.com/InfinitySamurai/RimConnect/wiki/Troubleshooting), 
-[FAQs](https://github.com/InfinitySamurai/RimConnect/wiki/FAQ), 
-[contribution guidelines (issues)](https://github.com/InfinitySamurai/RimConnect/wiki/Creating-an-issue), 
-[roadmaps](https://github.com/InfinitySamurai/RimConnect/wiki/Roadmap), 
-[changelogs](https://github.com/InfinitySamurai/RimConnect/wiki/changelog),
+[how to use it](https://github.com/Better-Scenes/RimConnect-mod/wiki/How-to-use), 
+[troubleshooting](https://github.com/Better-Scenes/RimConnect-mod/wiki/Troubleshooting), 
+[FAQs](https://github.com/Better-Scenes/RimConnect-mod/wiki/FAQ), 
+[contribution guidelines (issues)](https://github.com/Better-Scenes/RimConnect-mod/wiki/Creating-an-issue), 
+[roadmaps](https://github.com/Better-Scenes/RimConnect-mod/wiki/Roadmap), 
+[changelogs](https://github.com/Better-Scenes/RimConnect-mod/wiki/Changelog),
 and anything else that fits!
 
 ## What is RimConnect?
