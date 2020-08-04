@@ -1,5 +1,11 @@
 We'll try out best to keep this list up to date with our releases and what we have changed over time. All times associated with a releases are ISO date strings, because dates and timezones are hard
 
+### Mod release 2020-08-04T07:43:06.123Z
+- Added all inspirations as products in silver store
+- Added all mental breaks for polls
+- Added Pawn Porn event
+- Added worst colonist
+
 ### Mod release 2020-07-19T02:58:43.170Z
 - Change wording for silver award setting to indicate the time period (every 2 mins)
 - Add button that links to Github page for mod
