@@ -10,6 +10,8 @@ This could be a range of issues. The easiest one to check is to make sure that y
 
 An obscure issue we found is that if you have a proxy setup it'll fail to create connection to our server all together. Follow step 2 in [this](https://thegeekpage.com/disable-proxy-settings-in-windows-10-through-registry/) article, and if your screen looks like the below image, disable the proxy checkbox and set the "Automatically detect settings" checkbox.
 
+![Proxy settings](https://raw.githubusercontent.com/Better-Scenes/RimConnect-mod/master/images/wiki/ProxySettings.png)
+
 ## People aren't accumulating silver
 
 There is a known bug where if you load a game before putting your secret in, people can't accumulate points. This is easily fixed my saving your game, and reloading the map. We'll fix this soon, it's one of the tasks we have to stabilise the current release of RimConnect
