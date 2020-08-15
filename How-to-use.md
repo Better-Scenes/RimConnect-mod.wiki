@@ -28,7 +28,7 @@ To use RimConnect, there will be a golden square in the bottom right corner of t
 
 If there is a currently active poll, you can click on the options to cast your vote for what you would like to happen
 
-(Insert image here)
+![user voting screen](https://raw.githubusercontent.com/InfinitySamurai/RimConnect/master/rimconnectCreatedPoll.png)
 
 If you would like to purchase something with your silver, there is a store tab down the bottom of the RimConnect popup that you can click. In here you can set how much of an item you would like to purchase to send it to the streamer
 
