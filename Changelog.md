@@ -1,5 +1,9 @@
 We'll try out best to keep this list up to date with our releases and what we have changed over time. All times associated with a releases are ISO date strings, because dates and timezones are hard
 
+### Server release 2020-08-22T05:28:14.042Z
+- Added a minimum limit to the amount of silver viewers can spend (30 silver)
+- Did a bunch of style updates to server code, shouldn't have broken things 🤞 
+
 ### Mod release 2020-08-04T07:43:06.123Z
 - Added all inspirations as products in silver store
 - Added all mental breaks for polls
