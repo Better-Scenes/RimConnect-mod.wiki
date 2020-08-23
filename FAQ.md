@@ -17,6 +17,10 @@ Unfortunately it would be a lot of work to get RimConnect to work with other ser
 
 Twitch Toolkit (TTK) and RimConnect both enable viewers to interact directly with a streamer's Rimworld game. TTK uses chat commands to interact with it, while RimConnect has a stream overlay so there is less chat spam when you have a lot of users trying to interact with your game. TTK has been around a bit longer and has more features, but RimConnect is catching up and we hope to take all the best bits that TTK has done and bring them to life in our extension. TTK and RimConnect work well side by side, so feel free to use both at the same time
 
+## When I use RimConnect with the Multiplayer mod I get desyns
+
+This one is a really hard one to figure out. We put a good bit of testing into making sure that MP worked with RimConnect, however there are edge cases that we no doubt missed. There is also always the issue of mod compatibility, we can't be sure if the issue is with RimConnect or one of the mods you're using. If you discover a scenario that causes desyncs please drop by our discord at let us know and we'll try to debug the issue with you
+
 ## Some of my viewers can't see RimConnect when watching from their phones
 
 Unfortunately IPhone users have trouble seeing the RimConnect overlay because of the way IOS locks down their platform. We'd have to go through some approval process with Apple and we don't have the resources to do this.
