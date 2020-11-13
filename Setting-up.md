@@ -8,6 +8,7 @@ Follow these (hopefully) easy steps and you'll be set up in no time using RimCon
 ![Grab the secret](https://raw.githubusercontent.com/InfinitySamurai/RimConnect/master/rimconnectSecret.png)
 
 1. Under "My Extensions" make sure you "Set as Overlay 1"
+
 ![Set the extension in overlay 1](https://raw.githubusercontent.com/InfinitySamurai/RimConnect/master/rimconnectSetOverlay.png)
 
 1. Install the mod on steam (We currently don't have non-steam versions): https://steamcommunity.com/sharedfiles/filedetails/?id=1880784338
