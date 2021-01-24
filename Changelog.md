@@ -2,6 +2,7 @@ We'll try out best to keep this list up to date with our releases and what we ha
 
 ### Mod release 2021-01-24T02:58:38.332Z
 - Added Tornado event
+- Added Mega Tornado event
 - Added Power Beam event
 - Added Orbital Bombardment event 
 
