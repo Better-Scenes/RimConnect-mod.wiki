@@ -1,5 +1,21 @@
 We'll try out best to keep this list up to date with our releases and what we have changed over time. All times associated with a releases are ISO date strings, because dates and timezones are hard
 
+### Mod release 2021-01-24T05:35:36.732Z
+- Added all health effects that can be given to colonists via HediffGiver
+  - blood loss, 
+  - heart attack
+  - heatstroke, hypothermia, 
+  - bad back, 
+  - frail, 
+  - cataract, 
+  - hearing loss, 
+  - dementia, 
+  - alzheimer's, 
+  - asthma, 
+  - artery blockage, 
+  - carcinoma, 
+  - trauma savant
+
 ### Mod release 2021-01-24T02:58:38.332Z
 - Added Tornado event
 - Added Mega Tornado event
