@@ -1,5 +1,9 @@
 We'll try out best to keep this list up to date with our releases and what we have changed over time. All times associated with a releases are ISO date strings, because dates and timezones are hard
 
+### Mod release 2021-02-08T11:03:47.804Z
+- Added the meteorite event
+- Added Tamed animal events
+
 ### Mod release 2021-01-31T00:45:36.212Z
 - Pawns bought by viewers will now be named after the viewers
 
