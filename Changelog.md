@@ -1,5 +1,8 @@
 We'll try out best to keep this list up to date with our releases and what we have changed over time. All times associated with a releases are ISO date strings, because dates and timezones are hard
 
+### Mod release 2021-07-05T22:16:43.051Z
+- Updated to work with 1.3 and fixed issues from (undocumented) release 12 hours ago
+
 ### Mod release 2021-02-09T21:56:20.133Z
 - Updated the settings menu to dynamically load the categories
 
