@@ -1,5 +1,11 @@
 We'll try out best to keep this list up to date with our releases and what we have changed over time. All times associated with a releases are ISO date strings, because dates and timezones are hard
 
+### Server release 2021-08-21T04:04:16.899Z
+- Made some improvements to save time on large number of mods
+
+### Mod release 2021-08-10
+- Updated to work with 1.3
+
 ### Mod release 2021-07-05T22:16:43.051Z
 - Updated to work with 1.3 and fixed issues from (undocumented) release 12 hours ago
 
