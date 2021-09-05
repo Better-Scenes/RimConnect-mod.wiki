@@ -1,5 +1,8 @@
 We'll try out best to keep this list up to date with our releases and what we have changed over time. All times associated with a releases are ISO date strings, because dates and timezones are hard
 
+### Mod release 2021-09-05T03:03:16.754Z
+- Added Harmony dependency
+
 ### Server release 2021-08-21T04:04:16.899Z
 - Made some improvements to save time on large number of mods
 
