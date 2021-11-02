@@ -1,5 +1,8 @@
 We'll try out best to keep this list up to date with our releases and what we have changed over time. All times associated with a releases are ISO date strings, because dates and timezones are hard
 
+### Mod release 2021-11-02T00:51:25.112Z
+- Fixed a bug where if you put in your RC secret AFTER loading a world, viewers wouldn't accumulate points (due to world not being set on our backend)
+
 ### Mod release 2021-09-19T05:25:28.414Z
 - Added purchaser details to more events (Courtesy of AliceDTRH)
 
