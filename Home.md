@@ -21,7 +21,7 @@ You can get the Twitch extension over in the extension store: https://dashboard.
 
 You also need the [Rimworld mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1880784338)
 
-You can follow the instruction over [here](https://github.com/InfinitySamurai/RimConnect/wiki/Setting-up) to get started
+You can follow the instruction over [here](https://github.com/Better-Scenes/RimConnect-mod/wiki/Setting-up) to get started
 
 ## What extra info can you give me?
 
