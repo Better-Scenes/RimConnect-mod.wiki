@@ -1,5 +1,8 @@
 We'll try out best to keep this list up to date with our releases and what we have changed over time. All times associated with a releases are ISO date strings, because dates and timezones are hard
 
+### Server release 2022-06-18T08:36:00.644Z
+- Updated the server to recheck usernames every day and update them from Twitch to account for people changing their usernames
+
 ### Mod release 2021-11-02T00:51:25.112Z
 - Fixed a bug where if you put in your RC secret AFTER loading a world, viewers wouldn't accumulate points (due to world not being set on our backend)
 
