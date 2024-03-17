@@ -1,5 +1,10 @@
 We'll try out best to keep this list up to date with our releases and what we have changed over time. All times associated with a releases are ISO date strings, because dates and timezones are hard
 
+### Mod release 2024-03-17T04:45:01.573Z
+- Added ability to import and export settings. Thanks TMinz!
+- Fixed some grammar. Thanks dispencerr!
+- Hopefully fixed drop pods crashing through roofs. Thanks drzsda!
+
 ### Server release 2022-06-18T08:36:00.644Z
 - Updated the server to recheck usernames every day and update them from Twitch to account for people changing their usernames
 
