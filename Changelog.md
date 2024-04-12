@@ -1,5 +1,8 @@
 We'll try out best to keep this list up to date with our releases and what we have changed over time. All times associated with a releases are ISO date strings, because dates and timezones are hard
 
+### Mod release 2024-04-12T02:00:21.118Z
+- Update for 1.5 compatibility. Thanks TMinz
+
 ### Mod release 2024-03-17T04:45:01.573Z
 - Added ability to import and export settings. Thanks TMinz!
 - Fixed some grammar. Thanks dispencerr!
