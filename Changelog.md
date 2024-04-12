@@ -1,5 +1,8 @@
 We'll try out best to keep this list up to date with our releases and what we have changed over time. All times associated with a releases are ISO date strings, because dates and timezones are hard
 
+### Mod release 2024-04-12T06:58:18.883Z
+- Added safety check for description missing on items. Makes Rimworld work with VFE deserters (and likely other mods). Thanks Kuuchuu
+
 ### Mod release 2024-04-12T02:00:21.118Z
 - Update for 1.5 compatibility. Thanks TMinz
 
