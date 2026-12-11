@@ -1,5 +1,9 @@
 We'll try out best to keep this list up to date with our releases and what we have changed over time. All times associated with a releases are ISO date strings, because dates and timezones are hard
 
+### Mod release 2026-12-11T10:28:52.000Z
+- RimWorld 1.7 compatibility. Thanks @txm3278 for the patch
+- Still works on 1.6
+
 ### Mod release 2025-07-11T14:26:09.083Z
 - 1.6 compatibility. Thanks @Kuuchuu for the patch and @tminz for review
 
